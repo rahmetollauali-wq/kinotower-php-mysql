@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "PHP: локальный сервер 8082",
+      "type": "shell",
+      "command": "C:/OSPanel/modules/PHP-8.3/php.exe",
+      "args": [
+        "-S",
+        "127.0.0.1:8082",
+        "-t",
+        "."
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    }
+  ]
+}
